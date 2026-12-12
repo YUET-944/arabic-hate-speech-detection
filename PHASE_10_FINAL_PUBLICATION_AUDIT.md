@@ -53,11 +53,10 @@ Run these commands only after you explicitly authorize publishing:
 
 ```bash
 # 1. Create a recoverable local backup of the full repository state
-cp -R "/Users/myounaskhan/Downloads/Urooj Aws Project/arabic-hate-speech-osact5" \
-      "/Users/myounaskhan/Downloads/Urooj Aws Project/arabic-hate-speech-osact5-backup"
+cp -R "<REPOSITORY_PATH>" "<REPOSITORY_BACKUP_PATH>"
 
 # 2. Preserve original 'main' branch and create an independent orphan publication branch
-cd "/Users/myounaskhan/Downloads/Urooj Aws Project/arabic-hate-speech-osact5"
+cd "<REPOSITORY_PATH>"
 git checkout --orphan publish_main
 
 # 3. Stage only .gitignore-approved working-tree files and verify zero raw-tweet files are staged
