@@ -1,0 +1,266 @@
+[
+ {
+  "task": "A_offensive",
+  "model": "Majority class",
+  "param": 1.0,
+  "val_macro_f1": 0.3915,
+  "accuracy": 0.6819,
+  "macro_f1": 0.4054,
+  "pos_precision": 0.0,
+  "pos_recall": 0.0,
+  "pos_f1": 0.0,
+  "train_seconds": 0.26,
+  "cm": [
+   [
+    866,
+    0
+   ],
+   [
+    404,
+    0
+   ]
+  ]
+ },
+ {
+  "task": "A_offensive",
+  "model": "Naive Bayes (word TF-IDF)",
+  "param": 0.1,
+  "val_macro_f1": 0.7375,
+  "accuracy": 0.7425,
+  "macro_f1": 0.688,
+  "pos_precision": 0.6149,
+  "pos_recall": 0.5099,
+  "pos_f1": 0.5575,
+  "train_seconds": 0.31,
+  "cm": [
+   [
+    737,
+    129
+   ],
+   [
+    198,
+    206
+   ]
+  ]
+ },
+ {
+  "task": "A_offensive",
+  "model": "Logistic Regression (word TF-IDF)",
+  "param": 3,
+  "val_macro_f1": 0.7153,
+  "accuracy": 0.737,
+  "macro_f1": 0.704,
+  "pos_precision": 0.5792,
+  "pos_recall": 0.6337,
+  "pos_f1": 0.6052,
+  "train_seconds": 0.35,
+  "cm": [
+   [
+    680,
+    186
+   ],
+   [
+    148,
+    256
+   ]
+  ]
+ },
+ {
+  "task": "A_offensive",
+  "model": "Linear SVM (word TF-IDF)",
+  "param": 0.3,
+  "val_macro_f1": 0.7208,
+  "accuracy": 0.7354,
+  "macro_f1": 0.7015,
+  "pos_precision": 0.5776,
+  "pos_recall": 0.6262,
+  "pos_f1": 0.601,
+  "train_seconds": 0.28,
+  "cm": [
+   [
+    681,
+    185
+   ],
+   [
+    151,
+    253
+   ]
+  ]
+ },
+ {
+  "task": "A_offensive",
+  "model": "Linear SVM (char 2-5 TF-IDF)",
+  "param": 0.3,
+  "val_macro_f1": 0.782,
+  "accuracy": 0.7898,
+  "macro_f1": 0.7615,
+  "pos_precision": 0.6597,
+  "pos_recall": 0.7005,
+  "pos_f1": 0.6795,
+  "train_seconds": 1.89,
+  "cm": [
+   [
+    720,
+    146
+   ],
+   [
+    121,
+    283
+   ]
+  ]
+ },
+ {
+  "task": "A_offensive",
+  "model": "Linear SVM (word + char TF-IDF)",
+  "param": 0.3,
+  "val_macro_f1": 0.7795,
+  "accuracy": 0.7921,
+  "macro_f1": 0.7635,
+  "pos_precision": 0.6651,
+  "pos_recall": 0.698,
+  "pos_f1": 0.6812,
+  "train_seconds": 2.24,
+  "cm": [
+   [
+    724,
+    142
+   ],
+   [
+    122,
+    282
+   ]
+  ]
+ },
+ {
+  "task": "B_hate",
+  "model": "Majority class",
+  "param": 1.0,
+  "val_macro_f1": 0.4715,
+  "accuracy": 0.9142,
+  "macro_f1": 0.4776,
+  "pos_precision": 0.0,
+  "pos_recall": 0.0,
+  "pos_f1": 0.0,
+  "train_seconds": 0.27,
+  "cm": [
+   [
+    1161,
+    0
+   ],
+   [
+    109,
+    0
+   ]
+  ]
+ },
+ {
+  "task": "B_hate",
+  "model": "Naive Bayes (word TF-IDF)",
+  "param": 0.05,
+  "val_macro_f1": 0.6126,
+  "accuracy": 0.9094,
+  "macro_f1": 0.6187,
+  "pos_precision": 0.4423,
+  "pos_recall": 0.211,
+  "pos_f1": 0.2857,
+  "train_seconds": 0.31,
+  "cm": [
+   [
+    1132,
+    29
+   ],
+   [
+    86,
+    23
+   ]
+  ]
+ },
+ {
+  "task": "B_hate",
+  "model": "Logistic Regression (word TF-IDF)",
+  "param": 10,
+  "val_macro_f1": 0.6705,
+  "accuracy": 0.8913,
+  "macro_f1": 0.6872,
+  "pos_precision": 0.3926,
+  "pos_recall": 0.4862,
+  "pos_f1": 0.4344,
+  "train_seconds": 0.39,
+  "cm": [
+   [
+    1079,
+    82
+   ],
+   [
+    56,
+    53
+   ]
+  ]
+ },
+ {
+  "task": "B_hate",
+  "model": "Linear SVM (word TF-IDF)",
+  "param": 1,
+  "val_macro_f1": 0.6674,
+  "accuracy": 0.8937,
+  "macro_f1": 0.6835,
+  "pos_precision": 0.3968,
+  "pos_recall": 0.4587,
+  "pos_f1": 0.4255,
+  "train_seconds": 0.34,
+  "cm": [
+   [
+    1085,
+    76
+   ],
+   [
+    59,
+    50
+   ]
+  ]
+ },
+ {
+  "task": "B_hate",
+  "model": "Linear SVM (char 2-5 TF-IDF)",
+  "param": 0.3,
+  "val_macro_f1": 0.726,
+  "accuracy": 0.9055,
+  "macro_f1": 0.7513,
+  "pos_precision": 0.4658,
+  "pos_recall": 0.6881,
+  "pos_f1": 0.5556,
+  "train_seconds": 2.06,
+  "cm": [
+   [
+    1075,
+    86
+   ],
+   [
+    34,
+    75
+   ]
+  ]
+ },
+ {
+  "task": "B_hate",
+  "model": "Linear SVM (word + char TF-IDF)",
+  "param": 0.1,
+  "val_macro_f1": 0.7004,
+  "accuracy": 0.8992,
+  "macro_f1": 0.7365,
+  "pos_precision": 0.4417,
+  "pos_recall": 0.6606,
+  "pos_f1": 0.5294,
+  "train_seconds": 2.61,
+  "cm": [
+   [
+    1070,
+    91
+   ],
+   [
+    37,
+    72
+   ]
+  ]
+ }
+]

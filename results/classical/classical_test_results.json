@@ -1,0 +1,314 @@
+[
+  {
+    "task": "A_offensive",
+    "model": "Majority class",
+    "param": 1.0,
+    "split_evaluated": "official_test",
+    "n_train": 8887,
+    "n_eval": 2541,
+    "accuracy": 0.6509,
+    "macro_precision": 0.3255,
+    "macro_recall": 0.5,
+    "macro_f1": 0.3943,
+    "pos_precision": 0.0,
+    "pos_recall": 0.0,
+    "pos_f1": 0.0,
+    "train_seconds": 0.32,
+    "cm": [
+      [
+        1654,
+        0
+      ],
+      [
+        887,
+        0
+      ]
+    ]
+  },
+  {
+    "task": "A_offensive",
+    "model": "Naive Bayes (word TF-IDF)",
+    "param": 0.1,
+    "split_evaluated": "official_test",
+    "n_train": 8887,
+    "n_eval": 2541,
+    "accuracy": 0.7485,
+    "macro_precision": 0.7273,
+    "macro_recall": 0.6968,
+    "macro_f1": 0.7056,
+    "pos_precision": 0.6813,
+    "pos_recall": 0.5254,
+    "pos_f1": 0.5933,
+    "train_seconds": 0.32,
+    "cm": [
+      [
+        1436,
+        218
+      ],
+      [
+        421,
+        466
+      ]
+    ]
+  },
+  {
+    "task": "A_offensive",
+    "model": "Logistic Regression (word TF-IDF)",
+    "param": 3,
+    "split_evaluated": "official_test",
+    "n_train": 8887,
+    "n_eval": 2541,
+    "accuracy": 0.7438,
+    "macro_precision": 0.719,
+    "macro_recall": 0.7235,
+    "macro_f1": 0.721,
+    "pos_precision": 0.6272,
+    "pos_recall": 0.6561,
+    "pos_f1": 0.6413,
+    "train_seconds": 0.41,
+    "cm": [
+      [
+        1308,
+        346
+      ],
+      [
+        305,
+        582
+      ]
+    ]
+  },
+  {
+    "task": "A_offensive",
+    "model": "Linear SVM (word TF-IDF)",
+    "param": 0.3,
+    "split_evaluated": "official_test",
+    "n_train": 8887,
+    "n_eval": 2541,
+    "accuracy": 0.743,
+    "macro_precision": 0.7182,
+    "macro_recall": 0.7226,
+    "macro_f1": 0.7202,
+    "pos_precision": 0.6261,
+    "pos_recall": 0.655,
+    "pos_f1": 0.6402,
+    "train_seconds": 0.36,
+    "cm": [
+      [
+        1307,
+        347
+      ],
+      [
+        306,
+        581
+      ]
+    ]
+  },
+  {
+    "task": "A_offensive",
+    "model": "Linear SVM (char 2-5 TF-IDF)",
+    "param": 0.3,
+    "split_evaluated": "official_test",
+    "n_train": 8887,
+    "n_eval": 2541,
+    "accuracy": 0.7895,
+    "macro_precision": 0.7682,
+    "macro_recall": 0.7729,
+    "macro_f1": 0.7704,
+    "pos_precision": 0.6909,
+    "pos_recall": 0.7182,
+    "pos_f1": 0.7043,
+    "train_seconds": 2.58,
+    "cm": [
+      [
+        1369,
+        285
+      ],
+      [
+        250,
+        637
+      ]
+    ]
+  },
+  {
+    "task": "A_offensive",
+    "model": "Linear SVM (word + char TF-IDF)",
+    "param": 0.3,
+    "split_evaluated": "official_test",
+    "n_train": 8887,
+    "n_eval": 2541,
+    "accuracy": 0.7957,
+    "macro_precision": 0.7752,
+    "macro_recall": 0.7757,
+    "macro_f1": 0.7754,
+    "pos_precision": 0.7067,
+    "pos_recall": 0.7091,
+    "pos_f1": 0.7079,
+    "train_seconds": 3.04,
+    "cm": [
+      [
+        1393,
+        261
+      ],
+      [
+        258,
+        629
+      ]
+    ]
+  },
+  {
+    "task": "B_hate",
+    "model": "Majority class",
+    "param": 1.0,
+    "split_evaluated": "official_test",
+    "n_train": 8887,
+    "n_eval": 2541,
+    "accuracy": 0.8933,
+    "macro_precision": 0.4467,
+    "macro_recall": 0.5,
+    "macro_f1": 0.4718,
+    "pos_precision": 0.0,
+    "pos_recall": 0.0,
+    "pos_f1": 0.0,
+    "train_seconds": 0.45,
+    "cm": [
+      [
+        2270,
+        0
+      ],
+      [
+        271,
+        0
+      ]
+    ]
+  },
+  {
+    "task": "B_hate",
+    "model": "Naive Bayes (word TF-IDF)",
+    "param": 0.05,
+    "split_evaluated": "official_test",
+    "n_train": 8887,
+    "n_eval": 2541,
+    "accuracy": 0.893,
+    "macro_precision": 0.7031,
+    "macro_recall": 0.5875,
+    "macro_f1": 0.6132,
+    "pos_precision": 0.4954,
+    "pos_recall": 0.1993,
+    "pos_f1": 0.2842,
+    "train_seconds": 0.46,
+    "cm": [
+      [
+        2215,
+        55
+      ],
+      [
+        217,
+        54
+      ]
+    ]
+  },
+  {
+    "task": "B_hate",
+    "model": "Logistic Regression (word TF-IDF)",
+    "param": 10,
+    "split_evaluated": "official_test",
+    "n_train": 8887,
+    "n_eval": 2541,
+    "accuracy": 0.8953,
+    "macro_precision": 0.7255,
+    "macro_recall": 0.7269,
+    "macro_f1": 0.7262,
+    "pos_precision": 0.5092,
+    "pos_recall": 0.5129,
+    "pos_f1": 0.511,
+    "train_seconds": 0.51,
+    "cm": [
+      [
+        2136,
+        134
+      ],
+      [
+        132,
+        139
+      ]
+    ]
+  },
+  {
+    "task": "B_hate",
+    "model": "Linear SVM (word TF-IDF)",
+    "param": 1,
+    "split_evaluated": "official_test",
+    "n_train": 8887,
+    "n_eval": 2541,
+    "accuracy": 0.8933,
+    "macro_precision": 0.7189,
+    "macro_recall": 0.7096,
+    "macro_f1": 0.7141,
+    "pos_precision": 0.5,
+    "pos_recall": 0.476,
+    "pos_f1": 0.4877,
+    "train_seconds": 0.38,
+    "cm": [
+      [
+        2141,
+        129
+      ],
+      [
+        142,
+        129
+      ]
+    ]
+  },
+  {
+    "task": "B_hate",
+    "model": "Linear SVM (char 2-5 TF-IDF)",
+    "param": 0.3,
+    "split_evaluated": "official_test",
+    "n_train": 8887,
+    "n_eval": 2541,
+    "accuracy": 0.9067,
+    "macro_precision": 0.7556,
+    "macro_recall": 0.8032,
+    "macro_f1": 0.7764,
+    "pos_precision": 0.5515,
+    "pos_recall": 0.6716,
+    "pos_f1": 0.6057,
+    "train_seconds": 2.69,
+    "cm": [
+      [
+        2122,
+        148
+      ],
+      [
+        89,
+        182
+      ]
+    ]
+  },
+  {
+    "task": "B_hate",
+    "model": "Linear SVM (word + char TF-IDF)",
+    "param": 0.1,
+    "split_evaluated": "official_test",
+    "n_train": 8887,
+    "n_eval": 2541,
+    "accuracy": 0.8993,
+    "macro_precision": 0.74,
+    "macro_recall": 0.7941,
+    "macro_f1": 0.7629,
+    "pos_precision": 0.5219,
+    "pos_recall": 0.6605,
+    "pos_f1": 0.5831,
+    "train_seconds": 2.71,
+    "cm": [
+      [
+        2106,
+        164
+      ],
+      [
+        92,
+        179
+      ]
+    ]
+  }
+]

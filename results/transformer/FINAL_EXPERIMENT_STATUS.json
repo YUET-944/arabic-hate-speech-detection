@@ -1,0 +1,47 @@
+{
+  "verdict": "VERIFIED WITH LIMITATIONS",
+  "source": "Extracted from executed Colab notebook 02_transformers_colab_(2)_(1).ipynb (Cell 60)",
+  "reasons": [
+    "All six experiments finished training and official test inference in Google Colab.",
+    "mBERT Task A stopped early at Epoch 3; best checkpoint was Epoch 1 (Dev Macro-F1 = 0.7172).",
+    "mBERT Task B executed with 0 warmup steps (linear decay scheduler) due to a TrainingArguments warmup_ratio compatibility patch."
+  ],
+  "experiments": {
+    "MARBERT_A_offensive": {
+      "status": "COMPLETED",
+      "test_accuracy": 0.846517,
+      "test_macro_f1": 0.82511,
+      "test_pos_f1": 0.763923
+    },
+    "MARBERT_B_hate": {
+      "status": "COMPLETED",
+      "test_accuracy": 0.918536,
+      "test_macro_f1": 0.802984,
+      "test_pos_f1": 0.652101
+    },
+    "AraBERT_A_offensive": {
+      "status": "COMPLETED",
+      "test_accuracy": 0.845336,
+      "test_macro_f1": 0.827746,
+      "test_pos_f1": 0.772701
+    },
+    "AraBERT_B_hate": {
+      "status": "COMPLETED",
+      "test_accuracy": 0.934278,
+      "test_macro_f1": 0.826704,
+      "test_pos_f1": 0.690167
+    },
+    "mBERT_A_offensive": {
+      "status": "COMPLETED_EARLY_3_EPOCHS_BEST_EPOCH_1",
+      "test_accuracy": 0.730421,
+      "test_macro_f1": 0.680548,
+      "test_pos_f1": 0.554327
+    },
+    "mBERT_B_hate": {
+      "status": "COMPLETED_0_WARMUP_STEPS",
+      "test_accuracy": 0.90673,
+      "test_macro_f1": 0.771763,
+      "test_pos_f1": 0.596252
+    }
+  }
+}

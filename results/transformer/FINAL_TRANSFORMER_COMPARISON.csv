@@ -1,0 +1,7 @@
+model,task,test_accuracy,test_macro_f1,test_pos_f1,notes
+MARBERT,A_offensive,0.846517,0.82511,0.763923,Best epoch 1
+MARBERT,B_hate,0.918536,0.802984,0.652101,Best epoch 3
+AraBERTv02-twitter,A_offensive,0.845336,0.827746,0.772701,
+AraBERTv02-twitter,B_hate,0.934278,0.826704,0.690167,
+mBERT,A_offensive,0.730421,0.680548,0.554327,Stopped Epoch 3; best checkpoint Epoch 1 (Dev Macro-F1=0.7172)
+mBERT,B_hate,0.90673,0.771763,0.596252,Warmup steps = 0 (linear scheduler)

@@ -1,0 +1,35 @@
+# Python & Virtual Environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Jupyter & OS
+.ipynb_checkpoints/
+.DS_Store
+
+# Environment & Secrets
+.env
+.env.*
+*.pem
+*.key
+
+# Raw OSACT5 Dataset & Tweet-Text Prediction Exports (Do Not Redistribute)
+data/*.txt
+results/classical/*predictions*.csv
+
+# Large Checkpoints, Archives & Local Smoke/Diagnostic Outputs
+*.zip
+*.tar.gz
+*.bin
+*.safetensors
+*.pt
+checkpoints*/
+models/*/
+!models/CHECKPOINTS_MANIFEST.md
+*_smoke*/
+audit_diagnostics/
+logs/*_smoke_log.json
