@@ -16,7 +16,7 @@ Every `.py`, `.md`, `.json`, `.txt`, `.csv`, `.cff`, and `.ipynb` file in the cu
 |---|---:|---|
 | **1. Safe for Publication** | **92** | All source code (`training/`, `scripts/`, `run_experiments.py`, `make_figures.py`, `environment_check.py`), `notebooks/` (including `02_transformers_colab_executed_record.ipynb`), `results/classical/*.{json,csv,png}`, `results/classical_original/*` (no `text` column), `results/transformer/*`, `figures/*`, `reports/*`, `docs/*`, `README.md`, `CITATION.cff`, `data/README.md`. Arabic/marker hits in code/docs are strictly regexes (`إأآا`, `@USER`, `<LF>`) or `[مستخدم]`. |
 | **2. Contains Raw Tweet Text (Working Tree)** | **0** | All 5 `data/*.txt` files and 4 `results/classical/*predictions*.csv` files have already been removed from the working tree and added to `.gitignore`. |
-| **3. Potentially Sensitive / Restricted** | **0** | `0` API keys/tokens, `0` `/Users/...` private paths, `0` Yummy Desserts files. |
+| **3. Potentially Sensitive / Restricted** | **0** | `0` API keys/tokens, `0` machine-specific local paths, `0` Yummy Desserts files. |
 | **4. Requires Manual Review** | **2** | `tests/test_pipeline.py` (contains synthetic test string `"@USER هتهزر معايا <LF> URL"` & `"تجربة نص عربي"`) and `scripts/run_arabert_mps_pilot.py` (`"تجربة نص عربي"`) — both are benign synthetic unit-test/inference strings, safe for publication. |
 
 ---
